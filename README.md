@@ -1,6 +1,20 @@
 # Everything-Macroeconomics
 This project lists macroeconomic indicators to understand how the economy is doing and to spot investment opportunities. This list isn't comprehensive and doesn't try to cover every economy in the world. It attempts to cover the most common economies and currencies with a significant bias toward the United States because of the status of the US Dollar as the major reserve currency and the market capitalization of both NYSE and NASDAQ.
 
+## Table of Contents
+- [Indicators](#indicators)
+  - [Exchange Rates](#exchange-rates)
+  - [Interest Rates](#interest-rates)
+  - [Inflation Rates](#inflation-rates)
+  - [Housing Markets](#housing-markets)
+  - [Commodities](#commodities)
+  - [Crypto](#crypto)
+- [Glossary](#glossary)
+  - [Primitives](#primitives)
+  - [Policy](#policy)
+  - [Inequality](#inequality)
+  - [Dilemmas](#dilemmas)
+  - [History](#history)
 
 ## Indicators
 
@@ -26,18 +40,18 @@ This project lists macroeconomic indicators to understand how the economy is doi
 ### Housing Markets
 - Case-Shiller Home Price Index: [U.S. National](https://fred.stlouisfed.org/series/CSUSHPINSA), [CA-LA](https://fred.stlouisfed.org/series/LXXRSA), [CA-SD](https://fred.stlouisfed.org/series/SDXRSA), [CA-SF](https://fred.stlouisfed.org/series/SFXRSA), [WA-Seattle](https://fred.stlouisfed.org/series/SEXRNSA), [NY-NY](https://fred.stlouisfed.org/series/NYXRSA), [MA-Boston](https://fred.stlouisfed.org/series/BOXRSA)
 
-### Commodities 
+### Commodities
 - [SPDR Gold Trust (GLD)](https://www.google.com/finance/quote/GLD:NYSEARCA)
-- [IShare Silver Trust (SLV)](https://www.google.com/finance/quote/SLV:NYSEARCA)
+- [iShares Silver Trust (SLV)](https://www.google.com/finance/quote/SLV:NYSEARCA)
 - [WTI Oil Futures Contracts (USO)](https://www.google.com/finance/quote/USO:NYSEARCA)
 - [Brent Oil Futures Contracts (BNO)](https://www.google.com/finance/quote/BNO:NYSEARCA)
 
-### Crytpo
+### Crypto
 - [Bitcoin](https://www.google.com/finance/quote/BTC-USD)
 - [Ether](https://www.google.com/finance/quote/ETH-USD)
 
 ## Glossary
-#### Primitives
+### Primitives
 - [Opportunity Cost](https://en.wikipedia.org/wiki/Opportunity_cost)
 - [Unemployment](https://en.wikipedia.org/wiki/Unemployment)
 - [Inflation](https://en.wikipedia.org/wiki/Inflation)
@@ -45,7 +59,7 @@ This project lists macroeconomic indicators to understand how the economy is doi
 - [Business Cycle](https://en.wikipedia.org/wiki/Business_cycle)
 - [Financial Market](https://en.wikipedia.org/wiki/Financial_market)
 
-#### Policy
+### Policy
 - [Monetary Policy](https://en.wikipedia.org/wiki/Monetary_policy)
   - [Exchange Rate](https://en.wikipedia.org/wiki/Exchange_rate)
   - [Quantitative Easing](https://en.wikipedia.org/wiki/Quantitative_easing)
@@ -55,17 +69,17 @@ This project lists macroeconomic indicators to understand how the economy is doi
   - [Consumption](https://en.wikipedia.org/wiki/Household_final_consumption_expenditure)
   - [Trade Balance](https://en.wikipedia.org/wiki/Balance_of_trade)
 
-#### Inequality
+### Inequality
 - [Gini Coefficient](https://en.wikipedia.org/wiki/Gini_coefficient)
 - [The Elephant Curve](https://en.wikipedia.org/wiki/The_Elephant_Curve)
 - [Great Gatsby Curve](https://en.wikipedia.org/wiki/Great_Gatsby_Curve)
 - [Social Insurance](https://en.wikipedia.org/wiki/Social_insurance)
 
-#### Dilemmas
+### Dilemmas
 - [Phillips Curve](https://en.wikipedia.org/wiki/Phillips_curve)
 - [Leprechaun Economics](https://en.wikipedia.org/wiki/Leprechaun_economics)
 - [Tax Evasion](https://en.wikipedia.org/wiki/Tax_evasion)
 
-#### History
+### History
 - [Great Recession](https://en.wikipedia.org/wiki/Great_Recession)
 - [Great Depression](https://en.wikipedia.org/wiki/Great_Depression)
