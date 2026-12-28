@@ -38,7 +38,7 @@ This project lists macroeconomic indicators to understand how the economy is doi
 - CN CPI [Official](https://data.stats.gov.cn/english/easyquery.htm?cn=A01), [YCharts](https://ycharts.com/indicators/china_inflation_rate), [Investing](https://www.investing.com/economic-calendar/chinese-cpi-459)
 
 ### Housing Markets
-- Case-Shiller Home Price Index: [U.S. National](https://fred.stlouisfed.org/series/CSUSHPINSA), [CA-LA](https://fred.stlouisfed.org/series/LXXRSA), [CA-SD](https://fred.stlouisfed.org/series/SDXRSA), [CA-SF](https://fred.stlouisfed.org/series/SFXRSA), [WA-Seattle](https://fred.stlouisfed.org/series/SEXRNSA), [NY-NY](https://fred.stlouisfed.org/series/NYXRSA), [MA-Boston](https://fred.stlouisfed.org/series/BOXRSA)
+- Case-Shiller Home Price Index (seasonally adjusted): [U.S. National](https://fred.stlouisfed.org/series/CSUSHPISA), [CA-LA](https://fred.stlouisfed.org/series/LXXRSA), [CA-SD](https://fred.stlouisfed.org/series/SDXRSA), [CA-SF](https://fred.stlouisfed.org/series/SFXRSA), [WA-Seattle](https://fred.stlouisfed.org/series/SEXRSA), [NY-NY](https://fred.stlouisfed.org/series/NYXRSA), [MA-Boston](https://fred.stlouisfed.org/series/BOXRSA)
 
 ### Commodities
 - [SPDR Gold Trust (GLD)](https://www.google.com/finance/quote/GLD:NYSEARCA)
